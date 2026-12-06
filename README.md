@@ -1,0 +1,1 @@
+# Taller Gráfico Popular 505\n\nSitio estático responsive para GitHub Pages. Medios alojados en assets/.\n
